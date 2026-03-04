@@ -1,0 +1,5 @@
+username,group,shell
+alice,dev,/bin/bash
+bobby,qa,/bin/bash
+Musa,dev,/bin/zsh
+Nima,qa,/bin/bash
